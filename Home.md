@@ -7,7 +7,7 @@ Welcome to the gazebo_ros_demos wiki!
 GazeboとROSのインタフェースのためのロボットとコード例
 
 チュートリアル
-ROS URDF
+[ROS URDF](http://gazebosim.org/tutorials/?tut=ros_urdf)
 
 クイックスタート
 Rviz：
